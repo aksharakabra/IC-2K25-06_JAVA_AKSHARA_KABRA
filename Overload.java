@@ -25,3 +25,14 @@ result  = o1.test(10.88);
 System.out.println("result = "+result);
 }
 }
+
+
+// output->
+// javac Overload.java
+
+// java Overload
+// NO PARAMETERS!
+// a= 20
+// a and b = 10 20
+// double a = 10.88
+// result = 118.37440000000002
