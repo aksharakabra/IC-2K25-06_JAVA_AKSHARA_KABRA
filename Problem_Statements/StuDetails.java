@@ -31,7 +31,7 @@ class StuDetails {
         s2.calculate();
         s3.calculate();
     }
-
+}
 
 //   output->
 //   javac StuDetails.java
@@ -43,4 +43,3 @@ class StuDetails {
 // the result of three subjects are 62.72666666666667
 // the sum of three subject marks are 248.98000000000002
 // the result of three subjects are 82.99333333333334
-// }
